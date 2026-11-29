@@ -48,27 +48,28 @@ Proje kapsamında kullanıcı, mağaza sahibi ve yönetici olmak üzere farklı 
 ```text
 balsifa-web/
 │
-├── admin/          # Yönetici paneli
-├── magaza/         # Mağaza ve satıcı işlemleri
-├── member/         # Üyelik ve giriş işlemleri
-├── site/           # Kullanıcı arayüzü ve işlemleri
-├── source/         # CSS, JavaScript ve ortak dosyalar
-├── index.php       # Ana sayfa
-└── yc196502005.sql # Veritabanı dosyası
+├── admin/                      # Yönetici paneli
+├── database/
+│   └── balsifa_database.sql    # Anonimleştirilmiş veritabanı
+├── magaza/                     # Mağaza ve satıcı işlemleri
+├── member/                     # Üyelik ve giriş işlemleri
+├── site/                       # Kullanıcı arayüzü ve işlemleri
+├── source/                     # CSS, JavaScript ve ortak dosyalar
+└── index.php                   # Ana sayfa
 ```
 
 ## Veritabanı
 
-Projede MySQL kullanılmıştır. Veritabanı dosyası (`yc196502005.sql`) temel tablo yapılarını ve başlangıç verilerini içermektedir.
+Projede MySQL kullanılmaktadır. `database/balsifa_database.sql` dosyası, veritabanının tablo yapılarını ve örnek başlangıç kayıtlarını içermektedir.
 
-Veritabanında kullanıcılar, mağazalar, ürünler, sepet kayıtları, kargo durumları, yorumlar, iletişim mesajları ve yönetici bilgileri gibi veriler tutulmaktadır.
+Veritabanında kullanıcılar, mağazalar, ürünler, sepet kayıtları, kargo durumları, yorumlar, iletişim mesajları ve yönetici bilgileri gibi veriler tutulmaktadır. GitHub üzerinde paylaşılmak üzere kişisel bilgiler anonimleştirilmiştir.
 
 ## Kurulum
 
 1. Bilgisayarınıza XAMPP veya benzeri bir PHP ve MySQL geliştirme ortamı kurun.
 2. Projeyi indirin ve web sunucusunun kök dizinine yerleştirin.
-3. MySQL üzerinden `yc196502005` adında bir veritabanı oluşturun.
-4. `yc196502005.sql` dosyasını phpMyAdmin üzerinden içe aktarın.
+3. phpMyAdmin üzerinden `yc196502005` adında bir veritabanı oluşturun.
+4. `database/balsifa_database.sql` dosyasını phpMyAdmin üzerinden içe aktarın.
 5. `source/include/baglan.php` dosyasındaki veritabanı bağlantı ayarlarını kendi yerel ortamınıza göre düzenleyin.
 6. Projeyi aşağıdaki adres üzerinden açın:
 
